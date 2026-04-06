@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BLOK KULTURE — Hiphop Clothing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CSS-ONLY state checkboxes -->
+<input type="checkbox" id="to-checkout" class="pg-toggle"/>
+<input type="checkbox" id="order-done"  class="pg-toggle"/>
+<input type="radio"    id="pay-card" name="pay" checked class="pg-toggle"/>
+
+<!-- Ticker -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>NEW DROP</span><span>FREE SHIPPING OVER ₱2,500</span>
+    <span>LIMITED EDITION</span><span>STREET CULTURE</span>
+    <span>AUTHENTIC GEAR</span><span>BLOK KULTURE</span>
+    <span>NEW DROP</span><span>FREE SHIPPING OVER ₱2,500</span>
+    <span>LIMITED EDITION</span><span>STREET CULTURE</span>
+    <span>AUTHENTIC GEAR</span><span>BLOK KULTURE</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="nav-bar">
+    <div class="logo">BLOK<br/><sub>KULTURE</sub></div>
+
+    <div class="nav-links">
+      <a href="#shop">Shop</a>
+      <a href="#shop">Drops</a>
+      <a href="#shop">Lookbook</a>
+      <a href="#shop">About</a>
+      <label for="to-checkout" class="nav-cart">CART 🛒</label>
+    </div>
+
+    <input type="checkbox" id="ham" class="pg-toggle"/>
+    <label for="ham" class="ham-lbl" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </label>
+  </div>
+  <nav class="mob-nav">
+    <a href="#shop">Shop</a>
+    <a href="#shop">Drops</a>
+    <a href="#shop">Lookbook</a>
+    <a href="#shop">About</a>
+    <label for="to-checkout">CART 🛒</label>
+  </nav>
+</header>
+
+<!-- MAIN WRAP — page switching targets this -->
+<div class="wrap">
+
+  <!-- ══════════════════════════════
+       SHOP PAGE
+  ══════════════════════════════ -->
+  <div id="page-shop">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-tag">SS 2025 Drop Season</div>
+        <h1>
+          STREET<br/>
+          <span class="accent">IS YOUR</span>
+          STAGE
+        </h1>
+        <p class="hero-sub">Hiphop Culture — Certified Drip — Represent</p>
+        <div class="hero-btns">
+          <a href="#shop" class="btn-primary">Shop The Drop</a>
+          <a href="#shop" class="btn-outline">View Lookbook</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><h3>500+</h3><p>Styles Available</p></div>
+          <div class="stat-item"><h3>50K+</h3><p>Community Members</p></div>
+          <div class="stat-item"><h3>100%</h3><p>Authentic Gear</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="shop">
+      <div class="section">
+        <div class="sec-head">
+          <div class="sec-label">New Arrivals</div>
+          <h2>FRESH DROPS</h2>
+          <p>Latest pieces straight from the block</p>
+        </div>
+
+        <div class="product-grid">
+
+          <!-- 1 -->
+          <div class="p-card">
+            <div class="p-img">
+              <img src="item1.jpg" alt="Oversized Hoodie"/>
+              <span class="p-badge badge-drop">New Drop</span>
+              <div class="p-wish">♡</div>
+              <label for="to-checkout" class="p-cart-lbl">◆ ADD TO CART</label>
+            </div>
+            <div class="p-body">
+              <div class="p-category">Hoodies</div>
+              <div class="p-name">BLOK OG Oversized Hoodie</div>
+              <div class="p-row">
+                <div><span class="p-price">₱2,499</span><span class="p-old">₱2,999</span></div>
+                <div class="p-sizes">
+                  <span class="sz">S</span><span class="sz">M</span><span class="sz">L</span><span class="sz">XL</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2 -->
+          <div class="p-card">
+            <div class="p-img">
+              <img src="item2.jpg" alt="Baggy Cargo Pants"/>
+              <span class="p-badge badge-fire">🔥 Fire</span>
+              <div class="p-wish">♡</div>
+              <label for="to-checkout" class="p-cart-lbl">◆ ADD TO CART</label>
+            </div>
+            <div class="p-body">
+              <div class="p-category">Bottoms</div>
+              <div class="p-name">Street Cargo Baggy Pants</div>
+              <div class="p-row">
+                <div><span class="p-price">₱1,899</span></div>
+                <div class="p-sizes">
+                  <span class="sz">28</span><span class="sz">30</span><span class="sz">32</span><span class="sz">34</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 -->
+          <div class="p-card">
+            <div class="p-img">
+              <img src="item3.jpg" alt="Graphic Tee"/>
+              <span class="p-badge badge-ltd">Limited</span>
+              <div class="p-wish">♡</div>
+              <label for="to-checkout" class="p-cart-lbl">◆ ADD TO CART</label>
+            </div>
+            <div class="p-body">
+              <div class="p-category">Tees</div>
+              <div class="p-name">Graf Print Heavyweight Tee</div>
+              <div class="p-row">
+                <div><span class="p-price">₱999</span><span class="p-old">₱1,299</span></div>
+                <div class="p-sizes">
+                  <span class="sz">S</span><span class="sz">M</span><span class="sz">L</span><span class="sz">XL</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 -->
+          <div class="p-card">
+            <div class="p-img">
+              <img src="item4.jpg" alt="Bomber Jacket"/>
+              <span class="p-badge badge-drop">New Drop</span>
+              <div class="p-wish">♡</div>
+              <label for="to-checkout" class="p-cart-lbl">◆ ADD TO CART</label>
+            </div>
+            <div class="p-body">
+              <div class="p-category">Outerwear</div>
+              <div class="p-name">Block Varsity Bomber Jacket</div>
+              <div class="p-row">
+                <div><span class="p-price">₱3,799</span></div>
+                <div class="p-sizes">
+                  <span class="sz">S</span><span class="sz">M</span><span class="sz">L</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5 -->
+          <div class="p-card">
+            <div class="p-img">
+              <img src="item5.jpg" alt="Snapback Cap"/>
+              <span class="p-badge badge-fire">🔥 Fire</span>
+              <div class="p-wish">♡</div>
+              <label for="to-checkout" class="p-cart-lbl">◆ ADD TO CART</label>
+            </div>
+            <div class="p-body">
+              <div class="p-category">Headwear</div>
+              <div class="p-name">Kulture Flat Brim Snapback</div>
+              <div class="p-row">
+                <div><span class="p-price">₱799</span><span class="p-old">₱999</span></div>
+                <div class="p-sizes">
+                  <span class="sz">ONE SIZE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6 -->
+          <div class="p-card">
+            <div class="p-img">
+              <img src="item6.jpg" alt="Track Pants"/>
+              <span class="p-badge badge-ltd">Limited</span>
+              <div class="p-wish">♡</div>
+              <label for="to-checkout" class="p-cart-lbl">◆ ADD TO CART</label>
+            </div>
+            <div class="p-body">
+              <div class="p-category">Bottoms</div>
+              <div class="p-name">Retro Track Pants</div>
+              <div class="p-row">
+                <div><span class="p-price">₱1,499</span></div>
+                <div class="p-sizes">
+                  <span class="sz">S</span><span class="sz">M</span><span class="sz">L</span><span class="sz">XL</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7 -->
+          <div class="p-card">
+            <div class="p-img">
+              <img src="item7.jpg" alt="Crewneck"/>
+              <span class="p-badge badge-drop">New Drop</span>
+              <div class="p-wish">♡</div>
+              <label for="to-checkout" class="p-cart-lbl">◆ ADD TO CART</label>
+            </div>
+            <div class="p-body">
+              <div class="p-category">Crewnecks</div>
+              <div class="p-name">BLOK Embroidered Crewneck</div>
+              <div class="p-row">
+                <div><span class="p-price">₱1,799</span><span class="p-old">₱2,199</span></div>
+                <div class="p-sizes">
+                  <span class="sz">S</span><span class="sz">M</span><span class="sz">L</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8 -->
+          <div class="p-card">
+            <div class="p-img">
+              <img src="item8.jpg" alt="Crossbody Bag"/>
+              <span class="p-badge badge-fire">🔥 Fire</span>
+              <div class="p-wish">♡</div>
+              <label for="to-checkout" class="p-cart-lbl">◆ ADD TO CART</label>
+            </div>
+            <div class="p-body">
+              <div class="p-category">Accessories</div>
+              <div class="p-name">Street Utility Crossbody Bag</div>
+              <div class="p-row">
+                <div><span class="p-price">₱1,299</span></div>
+                <div class="p-sizes">
+                  <span class="sz">ONE SIZE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /product-grid -->
+      </div>
+    </section>
+
+    <!-- Banner -->
+    <div class="banner-strip">
+      <h2>REPRESENT YOUR BLOCK</h2>
+      <p>New drops every Friday — Don't sleep on it</p>
+      <label for="to-checkout" class="banner-btn">Shop All Gear →</label>
+    </div>
+
+  </div><!-- /page-shop -->
+
+
+  <!-- ══════════════════════════════
+       CHECKOUT PAGE
+  ══════════════════════════════ -->
+  <div id="page-checkout">
+    <div class="section">
+      <div class="sec-head">
+        <div class="sec-label">Secure Checkout</div>
+        <h2>COMPLETE YOUR ORDER</h2>
+        <p>Fill in your details below to finish your purchase</p>
+      </div>
+
+      <div class="checkout-wrap">
+        <div>
+
+          <!-- Contact -->
+          <div class="f-card">
+            <h3><span class="ic">◆</span> Contact Info</h3>
+            <div class="f-row">
+              <div class="f-group">
+                <label>First Name</label>
+                <input type="text" placeholder="Juan"/>
+              </div>
+              <div class="f-group">
+                <label>Last Name</label>
+                <input type="text" placeholder="dela Cruz"/>
+              </div>
+            </div>
+            <div class="f-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="juan@email.com"/>
+            </div>
+            <div class="f-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+63 9XX XXX XXXX"/>
+            </div>
+          </div>
+
+          <!-- Shipping -->
+          <div class="f-card">
+            <h3><span class="ic">◆</span> Shipping Address</h3>
+            <div class="f-group">
+              <label>Street / Barangay</label>
+              <input type="text" placeholder="123 Blok Street, Brgy. Hustle"/>
+            </div>
+            <div class="f-row">
+              <div class="f-group">
+                <label>City</label>
+                <input type="text" placeholder="Quezon City"/>
+              </div>
+              <div class="f-group">
+                <label>Province</label>
+                <input type="text" placeholder="Metro Manila"/>
+              </div>
+            </div>
+            <div class="f-row">
+              <div class="f-group">
+                <label>ZIP Code</label>
+                <input type="text" placeholder="1100"/>
+              </div>
+              <div class="f-group">
+                <label>Region</label>
+                <select>
+                  <option value="">Select region…</option>
+                  <option>NCR – Metro Manila</option>
+                  <option>Region I – Ilocos</option>
+                  <option>Region III – Central Luzon</option>
+                  <option>Region IV-A – CALABARZON</option>
+                  <option>Region VI – Western Visayas</option>
+                  <option>Region VII – Central Visayas</option>
+                  <option>Region XI – Davao</option>
+                </select>
+              </div>
+            </div>
+            <div class="f-group">
+              <label>Delivery Notes (optional)</label>
+              <textarea placeholder="Gate code, landmark, drop-off instructions…"></textarea>
+            </div>
+          </div>
+
+          <!-- Payment -->
+          <div class="f-card">
+            <h3><span class="ic">◆</span> Payment Method</h3>
+            <div class="pay-opts">
+              <div class="pay-opt">
+                <input type="radio" name="pay" id="pay-card" checked/>
+                <label for="pay-card">💳 Credit / Debit</label>
+              </div>
+              <div class="pay-opt">
+                <input type="radio" name="pay" id="pay-gcash"/>
+                <label for="pay-gcash">🏦 GCash</label>
+              </div>
+              <div class="pay-opt">
+                <input type="radio" name="pay" id="pay-maya"/>
+                <label for="pay-maya">📱 Maya</label>
+              </div>
+              <div class="pay-opt">
+                <input type="radio" name="pay" id="pay-cod"/>
+                <label for="pay-cod">🏪 COD</label>
+              </div>
+            </div>
+
+            <div class="card-fields">
+              <div class="f-group">
+                <label>Card Number</label>
+                <input type="text" placeholder="1234  5678  9012  3456" maxlength="19"/>
+              </div>
+              <div class="f-row">
+                <div class="f-group">
+                  <label>Expiry</label>
+                  <input type="text" placeholder="MM / YY" maxlength="7"/>
+                </div>
+                <div class="f-group">
+                  <label>CVV</label>
+                  <input type="text" placeholder="•••" maxlength="3"/>
+                </div>
+              </div>
+              <div class="f-group">
+                <label>Cardholder Name</label>
+                <input type="text" placeholder="JUAN DELA CRUZ"/>
+              </div>
+            </div>
+
+            <label for="order-done" class="place-btn-lbl">◆ PLACE ORDER ◆</label>
+          </div>
+
+          <label for="to-checkout" class="back-lbl">← Back to Shop</label>
+        </div>
+
+        <!-- Order Summary -->
+        <div>
+          <div class="order-box">
+            <h3>ORDER SUMMARY</h3>
+            <div class="o-item">
+              <span class="name">BLOK OG Oversized Hoodie (L)</span>
+              <span class="amt">₱2,499</span>
+            </div>
+            <div class="o-item">
+              <span class="name">Street Cargo Baggy Pants (32)</span>
+              <span class="amt">₱1,899</span>
+            </div>
+            <div class="o-item">
+              <span class="name">Kulture Snapback</span>
+              <span class="amt">₱799</span>
+            </div>
+            <div class="o-div"></div>
+            <div class="o-item"><span class="name">Subtotal</span><span class="amt">₱5,197</span></div>
+            <div class="o-item"><span class="name">Shipping</span><span class="amt" style="color:var(--yellow);">FREE</span></div>
+            <div class="o-div"></div>
+            <div class="o-total"><span>TOTAL</span><span class="price">₱5,197</span></div>
+            <p class="o-secure">🔒 256-bit SSL encrypted<br/>All transactions are 100% secure</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div><!-- /page-checkout -->
+
+
+  <!-- ══════════════════════════════
+       SUCCESS PAGE
+  ══════════════════════════════ -->
+  <div id="page-success">
+    <div class="success-ring">🎤</div>
+    <h2>ORDER CONFIRMED!</h2>
+    <p>Your gear is on its way. Expect delivery within 3–5 business days. Stay fly and keep reppin' the block.</p>
+    <label for="to-checkout" class="success-back">← KEEP SHOPPING</label>
+  </div>
+
+
+  <!-- ══════════════════════════════
+       FOOTER
+  ══════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+
+        <div class="f-brand">
+          <div class="logo">BLOK<br/><sub style="font-family:'Barlow Condensed',sans-serif;font-size:.4rem;letter-spacing:.35em;color:#555;font-weight:600;text-transform:uppercase;">KULTURE</sub></div>
+          <p>Born on the block. Built for the culture. Premium hiphop streetwear shipped across the Philippines and beyond.</p>
+          <div class="socials">
+            <a class="soc" href="#" title="Facebook">📘</a>
+            <a class="soc" href="#" title="Instagram">📸</a>
+            <a class="soc" href="#" title="TikTok">🎵</a>
+            <a class="soc" href="#" title="Twitter / X">🐦</a>
+            <a class="soc" href="#" title="YouTube">▶️</a>
+            <a class="soc" href="#" title="Spotify">🎧</a>
+          </div>
+        </div>
+
+        <div class="f-col">
+          <h4>Shop</h4>
+          <a href="#">New Drops</a>
+          <a href="#">Hoodies</a>
+          <a href="#">Tees</a>
+          <a href="#">Bottoms</a>
+          <a href="#">Headwear</a>
+          <a href="#">Accessories</a>
+        </div>
+
+        <div class="f-col">
+          <h4>Support</h4>
+          <a href="#">Help Center</a>
+          <a href="#">Track Order</a>
+          <a href="#">Returns & Exchange</a>
+          <a href="#">Size Guide</a>
+          <a href="#">Contact Us</a>
+        </div>
+
+        <div class="f-col">
+          <h4>Brand</h4>
+          <a href="#">Our Story</a>
+          <a href="#">Lookbook</a>
+          <a href="#">Collaborations</a>
+          <a href="#">Careers</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+
+      </div><!-- /footer-top -->
+
+      <div class="footer-bot">
+        <p>© 2025 BLOK KULTURE. All rights reserved. Made with 🤙 in the Philippines.</p>
+        <div class="footer-bot-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /wrap -->
+</body>
+</html>
